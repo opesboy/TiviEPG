@@ -1,0 +1,94 @@
+#!/bin/sh
+# TiviEPG installer - Design & development by OpesBoy
+# wget -q --no-check-certificate "https://raw.githubusercontent.com/opesboy/TiviEPG/main/installer.sh" -O - | /bin/sh
+
+BASE="https://raw.githubusercontent.com/opesboy/TiviEPG/main"
+PKG="enigma2-plugin-extensions-tiviepg"
+TMP="/tmp/tiviepg_install"
+
+echo "=============================================="
+echo "   TiviEPG installer  -  by OpesBoy"
+echo "=============================================="
+
+dl() {
+    rm -f "$2"
+    wget -q --no-check-certificate -O "$2" "$1" 2>/dev/null
+    [ -s "$2" ] || wget -q -O "$2" "$1" 2>/dev/null
+    [ -s "$2" ] || curl -s -k -L -o "$2" "$1" 2>/dev/null
+    [ -s "$2" ]
+}
+
+rm -rf "${TMP:?}"
+mkdir -p "$TMP" && cd "$TMP" || { echo "Cannot use $TMP"; exit 1; }
+
+if ! dl "$BASE/update.json" update.json; then
+    echo "Cannot download update.json - check the internet connection."
+    exit 1
+fi
+
+VER=$(sed -n 's/.*"version": *"\([^"]*\)".*/\1/p' update.json | head -n 1)
+if [ -z "$VER" ]; then
+    echo "Cannot read the version from update.json."
+    exit 1
+fi
+
+# DreamOS is a dpkg/apt system; its "opkg" (when present) is only an apt wrapper that refuses .ipk
+if command -v dpkg >/dev/null 2>&1 && [ -f /var/lib/dpkg/status ] && [ ! -f /var/lib/opkg/status ]; then
+    EXT="deb"
+elif command -v opkg >/dev/null 2>&1; then
+    EXT="ipk"
+elif command -v dpkg >/dev/null 2>&1; then
+    EXT="deb"
+else
+    echo "No package manager (opkg / dpkg) found."
+    exit 1
+fi
+
+FILE="${PKG}_${VER}_all.${EXT}"
+echo "Version : $VER"
+echo "Package : $FILE"
+
+if ! dl "$BASE/$FILE" "$FILE"; then
+    echo "Download failed: $FILE"
+    exit 1
+fi
+
+# SHA-256 from update.json (the line after "url" in the "ipk" / "deb" entry)
+SHA=$(grep -A 3 "\"$EXT\"" update.json | sed -n 's/.*"sha256": *"\([a-fA-F0-9]\{64\}\)".*/\1/p' | head -n 1)
+if command -v sha256sum >/dev/null 2>&1 && [ -n "$SHA" ]; then
+    GOT=$(sha256sum "$FILE" | cut -d ' ' -f 1)
+    if [ "$GOT" != "$SHA" ]; then
+        echo "SHA-256 mismatch - installation cancelled."
+        rm -rf "${TMP:?}"
+        exit 1
+    fi
+    echo "SHA-256 verified."
+else
+    echo "sha256sum not available - checksum not verified."
+fi
+
+echo "Installing..."
+if [ "$EXT" = "ipk" ]; then
+    opkg install --force-reinstall --force-downgrade "$TMP/$FILE"
+else
+    dpkg -i --force-downgrade "$TMP/$FILE" || apt-get -f -y install
+fi
+RC=$?
+cd /
+rm -rf "${TMP:?}"
+
+if [ $RC -ne 0 ]; then
+    echo "Installation failed."
+    exit 1
+fi
+
+echo "=============================================="
+echo "   TiviEPG $VER installed. Restarting GUI..."
+echo "=============================================="
+sleep 2
+if command -v systemctl >/dev/null 2>&1 && [ -d /run/systemd/system ]; then
+    systemctl restart enigma2
+else
+    killall -9 enigma2 >/dev/null 2>&1
+fi
+exit 0

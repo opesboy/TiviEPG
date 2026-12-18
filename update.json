@@ -1,0 +1,16 @@
+{
+  "name": "TiviEPG",
+  "version": "1.0.1",
+  "revision": 1,
+  "notes": "Online update. Links shared between images on the same receiver (multiboot) through the HDD / USB, each image with its own EPG file. Python 2 pictures fixed. Guide mapping on IPTV, EPGShare guides, 6 / 12 / 18 / 24 hour updates, EPG kept on HDD / USB.",
+  "packages": {
+    "ipk": {
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.1_all.ipk",
+      "sha256": "47c09a288a8313f072264d8bdf3f62e8abab98f4b7d0207a14afc4065130e7ea"
+    },
+    "deb": {
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.1_all.deb",
+      "sha256": "fae717fbb91e351ecd0471fcf5d895e661845ef1d2939a30c3002d7039953bf6"
+    }
+  }
+}
