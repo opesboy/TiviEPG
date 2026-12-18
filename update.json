@@ -1,16 +1,16 @@
 {
   "name": "TiviEPG",
-  "version": "1.0.2",
-  "revision": 2,
-  "notes": "Developed by OpesBoy with the version number on the main screen.",
+  "version": "1.0.3",
+  "revision": 3,
+  "notes": "Maintenance update.",
   "packages": {
     "ipk": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.2_all.ipk",
-      "sha256": "8ffd7160a3249ff393f55c530054f5d1cb1af68bd85bda0f6a4a5899424aba82"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.3_all.ipk",
+      "sha256": "2d2aec64bedf7f41a18a4fb464e597281fe9873f086f5651bca27024dc93dfbf"
     },
     "deb": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.2_all.deb",
-      "sha256": "5e4ff067542819af349db31662446168fca4fc690cd6b7ac478a860aeeaa90d2"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.3_all.deb",
+      "sha256": "12dc6f5920f475546a5c9f65352b73c8ae4acb39af7e25e630ad7b0ec0e5cd2f"
     }
   }
 }
