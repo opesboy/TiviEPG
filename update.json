@@ -1,16 +1,16 @@
 {
   "name": "TiviEPG",
-  "version": "1.0.5",
-  "revision": 5,
-  "notes": "The update offer appears as soon as TiviEPG opens.",
+  "version": "1.0.6",
+  "revision": 6,
+  "notes": "Updates are found right after they are published (GitHub API, raw as fallback).",
   "packages": {
     "ipk": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.5_all.ipk",
-      "sha256": "53230e124cc385d5115f4cfcbfd0caf5d8b3a65facee2c34e8b93252a91bdc0d"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.6_all.ipk",
+      "sha256": "b36764ef1beb1fa089c7321663d1a6e578e0ed6162ad0527e05c6d999e10e7b8"
     },
     "deb": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.5_all.deb",
-      "sha256": "152ba6d61ebaf25d0dd2bcf729ee3990b424033a19b8bf5ada6c55f5f20f9410"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.6_all.deb",
+      "sha256": "a06e9266630de6da4736b4916a2c4f6f0add43e5d26cd7678d88be7b523c6f70"
     }
   }
 }
