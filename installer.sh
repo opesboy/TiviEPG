@@ -83,12 +83,17 @@ if [ $RC -ne 0 ]; then
 fi
 
 echo "=============================================="
-echo "   TiviEPG $VER installed. Restarting GUI..."
+echo "   TiviEPG $VER installed."
+echo "   The GUI restarts in 3 seconds."
 echo "=============================================="
-sleep 2
-if command -v systemctl >/dev/null 2>&1 && [ -d /run/systemd/system ]; then
-    systemctl restart enigma2
+# Restart in the background, after this script has returned: a web terminal running inside
+# enigma2 (e.g. TiviMateE2 Web) then gets the whole output instead of a network error.
+RESTART='sleep 3; if command -v systemctl >/dev/null 2>&1 && [ -d /run/systemd/system ]; then systemctl restart enigma2; else killall -9 enigma2; fi'
+if command -v setsid >/dev/null 2>&1; then
+    setsid sh -c "$RESTART" </dev/null >/dev/null 2>&1 &
+elif command -v nohup >/dev/null 2>&1; then
+    nohup sh -c "$RESTART" </dev/null >/dev/null 2>&1 &
 else
-    killall -9 enigma2 >/dev/null 2>&1
+    sh -c "$RESTART" </dev/null >/dev/null 2>&1 &
 fi
 exit 0
