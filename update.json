@@ -1,16 +1,16 @@
 {
   "name": "TiviEPG",
-  "version": "1.0.7",
-  "revision": 7,
-  "notes": "Time shift for a channel or a whole guide (Options). Remove a link from Options or with OK on a linked channel.",
+  "version": "1.0.8",
+  "revision": 8,
+  "notes": "Automatic time correction against the satellite EPG. Programme language: Arabic or English when the guide has both. Lighter on the receiver: no full import after every restart, pauses for the GUI while guides are read and imported. Multiboot links found at nearby satellite positions (8.0W / 7.0W).",
   "packages": {
     "ipk": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.7_all.ipk",
-      "sha256": "03938ab01033d0d1c7184cc1bfe1552d13fb92a4de1349a83b48894c7ba0f133"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.8_all.ipk",
+      "sha256": "bdc7b745f6ea2498447b77232e2f4ee1b0b89b8b009859d4f3f1759789d465d7"
     },
     "deb": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.7_all.deb",
-      "sha256": "e581f573109d063df376e710db06f9a0b2fda6073b602a89095df54f32e58d1a"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.8_all.deb",
+      "sha256": "96d967d1f321dc8d846897f460f851499908b34ba0b836bfaeba1de99c4e1415"
     }
   }
 }
