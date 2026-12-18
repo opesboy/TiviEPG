@@ -1,16 +1,16 @@
 {
   "name": "TiviEPG",
-  "version": "1.0.9",
-  "revision": 9,
-  "notes": "Storage location in Options: any drive or folder (folder browser). More guide sources: IPTV Index (18 Arab countries), GlobeTV, and Arabic guides from GitHub (MBC / Shahid, beIN, Rotana, elCinema, Nilesat). Guides not updated for 30 days are hidden.",
+  "version": "1.0.10",
+  "revision": 10,
+  "notes": "Storage location: any folder on a drive (folder browser). No more freezes while watching: the EPG file is written only after the scheduled update, and a channel is checked once, 2.5 minutes after you switch to it. Satellite channels only.",
   "packages": {
     "ipk": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.9_all.ipk",
-      "sha256": "bd55b5dd7bb19e95f0290480e9c9c5ee1e1719e4268bf9de33cedda384604b27"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.10_all.ipk",
+      "sha256": "cdeb2e68c975da3e0bf71febefbd262e61c1ed7a1eb2031a661e2906980e5802"
     },
     "deb": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.9_all.deb",
-      "sha256": "fbe7f6e9773a0edcc78de812c8e1e39d49227ec6f279081f72831d9b3e21f7a5"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.10_all.deb",
+      "sha256": "b67a231a09075792bd69d2e540bc346ced59767de6ebb4571414b2e787cf3e94"
     }
   }
 }
