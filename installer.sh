@@ -21,7 +21,17 @@ dl() {
 rm -rf "${TMP:?}"
 mkdir -p "$TMP" && cd "$TMP" || { echo "Cannot use $TMP"; exit 1; }
 
-if ! dl "$BASE/update.json" update.json; then
+# update.json from the GitHub API first: raw.githubusercontent.com can serve a copy up to
+# 5 minutes old right after a release. raw stays the fallback.
+API="https://api.github.com/repos/opesboy/TiviEPG/contents/update.json?ref=main"
+api_json() {
+    rm -f "$1"
+    wget -q --no-check-certificate --header "Accept: application/vnd.github.raw" -O "$1" "$API" 2>/dev/null
+    grep -q '"revision"' "$1" 2>/dev/null || curl -s -k -L -H "Accept: application/vnd.github.raw" -o "$1" "$API" 2>/dev/null
+    grep -q '"revision"' "$1" 2>/dev/null
+}
+
+if ! api_json update.json && ! dl "$BASE/update.json" update.json; then
     echo "Cannot download update.json - check the internet connection."
     exit 1
 fi
