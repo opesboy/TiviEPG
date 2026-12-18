@@ -1,16 +1,16 @@
 {
   "name": "TiviEPG",
-  "version": "1.0.8",
-  "revision": 8,
-  "notes": "Automatic time correction against the satellite EPG. Programme language: Arabic or English when the guide has both. Lighter on the receiver: no full import after every restart, pauses for the GUI while guides are read and imported. Multiboot links found at nearby satellite positions (8.0W / 7.0W).",
+  "version": "1.0.9",
+  "revision": 9,
+  "notes": "Storage location in Options: any drive or folder (folder browser). More guide sources: IPTV Index (18 Arab countries), GlobeTV, and Arabic guides from GitHub (MBC / Shahid, beIN, Rotana, elCinema, Nilesat). Guides not updated for 30 days are hidden.",
   "packages": {
     "ipk": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.8_all.ipk",
-      "sha256": "bdc7b745f6ea2498447b77232e2f4ee1b0b89b8b009859d4f3f1759789d465d7"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.9_all.ipk",
+      "sha256": "bd55b5dd7bb19e95f0290480e9c9c5ee1e1719e4268bf9de33cedda384604b27"
     },
     "deb": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.8_all.deb",
-      "sha256": "96d967d1f321dc8d846897f460f851499908b34ba0b836bfaeba1de99c4e1415"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.9_all.deb",
+      "sha256": "fbe7f6e9773a0edcc78de812c8e1e39d49227ec6f279081f72831d9b3e21f7a5"
     }
   }
 }
