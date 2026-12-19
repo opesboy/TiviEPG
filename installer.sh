@@ -42,13 +42,8 @@ if [ -z "$VER" ]; then
     exit 1
 fi
 
-# DreamOS is a dpkg/apt system; its "opkg" (when present) is only an apt wrapper that refuses .ipk.
-# An image with opkg's own files is an opkg image even when dpkg is there too (Dreambox + OpenATV).
-OPKG_IMAGE=0
-if [ -d /etc/opkg ] || [ -f /var/lib/opkg/status ] || [ -f /usr/lib/opkg/status ]; then
-    OPKG_IMAGE=1
-fi
-if command -v dpkg >/dev/null 2>&1 && [ -f /var/lib/dpkg/status ] && [ "$OPKG_IMAGE" = 0 ]; then
+# DreamOS is a dpkg/apt system; its "opkg" (when present) is only an apt wrapper that refuses .ipk
+if command -v dpkg >/dev/null 2>&1 && [ -f /var/lib/dpkg/status ] && [ ! -f /var/lib/opkg/status ]; then
     EXT="deb"
 elif command -v opkg >/dev/null 2>&1; then
     EXT="ipk"

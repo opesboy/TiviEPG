@@ -1,16 +1,16 @@
 {
   "name": "TiviEPG",
-  "version": "1.0.15",
-  "revision": 15,
-  "notes": "IPTV bouquets from BouquetMakerXtream, installer fix for Dreambox with OpenATV",
+  "version": "1.0.16",
+  "revision": 16,
+  "notes": "Keeps the guide on channels whose satellite EPG is empty (MBC Masr), IPTV bouquets from BouquetMakerXtream",
   "packages": {
     "ipk": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.15_all.ipk",
-      "sha256": "43230047961849ddf743eee22b7863bff177f74e05fa1668998e4738a592b15a"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.16_all.ipk",
+      "sha256": "7a09276f1244dc51cb754fc4e89ff882a893c31f07e87489bd10b1135bb8a134"
     },
     "deb": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.15_all.deb",
-      "sha256": "0f998231c0c4e1cc0b9b6abde5d0e5470e14ed8366ebca06f3ef7430bf780b03"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.16_all.deb",
+      "sha256": "76038cfcbd145842c917a4af6e605c2021bd8824efeb12542952525575bdf2b0"
     }
   }
 }
