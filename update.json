@@ -1,16 +1,16 @@
 {
   "name": "TiviEPG",
-  "version": "1.0.14",
-  "revision": 14,
-  "notes": "OSN guide in Arabic and English (70 channels), new guide sources: epg.pw, EPGTalk, i.mjh.nz",
+  "version": "1.0.15",
+  "revision": 15,
+  "notes": "IPTV bouquets from BouquetMakerXtream, installer fix for Dreambox with OpenATV",
   "packages": {
     "ipk": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.14_all.ipk",
-      "sha256": "55b1ef3465afa59626f5a6c8125d1548970bcf151121c7633a49441ce908d10b"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.15_all.ipk",
+      "sha256": "43230047961849ddf743eee22b7863bff177f74e05fa1668998e4738a592b15a"
     },
     "deb": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.14_all.deb",
-      "sha256": "bc10294c488439b1cf0a9888f430e64e1e02ae03666dd2ce24f81d141e97e696"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.15_all.deb",
+      "sha256": "0f998231c0c4e1cc0b9b6abde5d0e5470e14ed8366ebca06f3ef7430bf780b03"
     }
   }
 }
