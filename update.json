@@ -1,16 +1,16 @@
 {
   "name": "TiviEPG",
-  "version": "1.0.12",
-  "revision": 12,
-  "notes": "One Arabic entry at the top of the country list holds every Arabic guide: Arab countries from every source, MBC / Shahid, OSN, beIN, Rotana, elCinema and Nilesat. Smoother country list.",
+  "version": "1.0.13",
+  "revision": 13,
+  "notes": "Automatic time correction for channels already linked",
   "packages": {
     "ipk": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.12_all.ipk",
-      "sha256": "940a0d333b27c7f9d682c480bf82a91e61d9c3ec7268b69fc56d6a2c29ec9de9"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.13_all.ipk",
+      "sha256": "3cce524e40aae269752eab9997e48b2a89c3913b2672110bdcb5df8686961bcd"
     },
     "deb": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.12_all.deb",
-      "sha256": "7651dba3276980f152b3814f7667a59f986b52e614ce871f4a719fa50df5e27c"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.13_all.deb",
+      "sha256": "44a3109664bb0759749e0c3b60942416bfa68236644fb7f93eb53b76cccd0fe9"
     }
   }
 }
