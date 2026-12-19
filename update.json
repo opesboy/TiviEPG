@@ -1,16 +1,16 @@
 {
   "name": "TiviEPG",
-  "version": "1.0.10",
-  "revision": 10,
-  "notes": "Storage location: any folder on a drive (folder browser). No more freezes while watching: the EPG file is written only after the scheduled update, and a channel is checked once, 2.5 minutes after you switch to it. Satellite channels only.",
+  "version": "1.0.11",
+  "revision": 11,
+  "notes": "IPTV channels and bouquets are back. The country list opens complete the first time (all sources, with dates).",
   "packages": {
     "ipk": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.10_all.ipk",
-      "sha256": "cdeb2e68c975da3e0bf71febefbd262e61c1ed7a1eb2031a661e2906980e5802"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.11_all.ipk",
+      "sha256": "e7a8947a42a328e683d7ae5f306519a63faca40c2776f12b3cd466f1fa8e4167"
     },
     "deb": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.10_all.deb",
-      "sha256": "b67a231a09075792bd69d2e540bc346ced59767de6ebb4571414b2e787cf3e94"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.11_all.deb",
+      "sha256": "85c911d2a59f5b80323fe7c3a6a36562b66fb4c669e7f2e5f2421800ab0e79b0"
     }
   }
 }
