@@ -1,16 +1,16 @@
 {
   "name": "TiviEPG",
-  "version": "1.0.11",
-  "revision": 11,
-  "notes": "IPTV channels and bouquets are back. The country list opens complete the first time (all sources, with dates).",
+  "version": "1.0.12",
+  "revision": 12,
+  "notes": "One Arabic entry at the top of the country list holds every Arabic guide: Arab countries from every source, MBC / Shahid, OSN, beIN, Rotana, elCinema and Nilesat. Smoother country list.",
   "packages": {
     "ipk": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.11_all.ipk",
-      "sha256": "e7a8947a42a328e683d7ae5f306519a63faca40c2776f12b3cd466f1fa8e4167"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.12_all.ipk",
+      "sha256": "940a0d333b27c7f9d682c480bf82a91e61d9c3ec7268b69fc56d6a2c29ec9de9"
     },
     "deb": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.11_all.deb",
-      "sha256": "85c911d2a59f5b80323fe7c3a6a36562b66fb4c669e7f2e5f2421800ab0e79b0"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.12_all.deb",
+      "sha256": "7651dba3276980f152b3814f7667a59f986b52e614ce871f4a719fa50df5e27c"
     }
   }
 }
