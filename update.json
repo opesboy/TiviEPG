@@ -1,16 +1,16 @@
 {
   "name": "TiviEPG",
-  "version": "1.0.16",
-  "revision": 16,
-  "notes": "Keeps the guide on channels whose satellite EPG is empty (MBC Masr), IPTV bouquets from BouquetMakerXtream",
+  "version": "1.0.17",
+  "revision": 17,
+  "notes": "New guide, bouquet, review and options designs, Tivi apps",
   "packages": {
     "ipk": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.16_all.ipk",
-      "sha256": "7a09276f1244dc51cb754fc4e89ff882a893c31f07e87489bd10b1135bb8a134"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.17_all.ipk",
+      "sha256": "2ae826a4145a54d570cd4b668f62c3297365587804576f18fcbc4727817e8fd8"
     },
     "deb": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.16_all.deb",
-      "sha256": "76038cfcbd145842c917a4af6e605c2021bd8824efeb12542952525575bdf2b0"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.17_all.deb",
+      "sha256": "ea62963ebddc340e329d6e1fbafcf638b8d3c0854ac69cfdfafaec42a4cb1b4e"
     }
   }
 }
