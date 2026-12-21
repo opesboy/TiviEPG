@@ -1,16 +1,18 @@
 {
   "name": "TiviEPG",
-  "version": "1.0.18",
-  "revision": 18,
-  "notes": "Screens in 13 languages, Rytec guides, Update guides now, picons for linked channels from the guide logos, a moved programme is replaced instead of shown twice, Tivi apps, new options design",
+  "version": "1.0.19",
+  "revision": 19,
+  "notes": "Fixed rapid channel linking, mixed satellite/IPTV bouquet sorting, missing IPTV EPG IDs with user confirmation and backup, Python 2.7 XZ/Rytec guide fallback, verified installer with graceful GUI restart.",
   "packages": {
     "ipk": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.18_all.ipk",
-      "sha256": "5a21b2992f7c871bbed5906991d35794351c4ea7154ad0d13ccadb1c7d8bb598"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.19_all.ipk",
+      "sha256": "8d72553114fe03c16a298da3c06df2c904448b63f2182214307235151160a861",
+      "size": 3169440
     },
     "deb": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.18_all.deb",
-      "sha256": "0df463938e3a1b6c0cab62e76ba36a700667839673782adeda4682994302711d"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.19_all.deb",
+      "sha256": "db3f02d8f373dd5b8e24c094675648c95b97bc72f7701634bf8d112aad4f360d",
+      "size": 3169436
     }
   }
 }
