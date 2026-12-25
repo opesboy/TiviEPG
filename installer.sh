@@ -27,7 +27,7 @@ import base64, hashlib, json, os, re, shutil, subprocess, sys, tempfile
 BASE = 'https://raw.githubusercontent.com/opesboy/TiviEPG/main/'
 API = 'https://api.github.com/repos/opesboy/TiviEPG/contents/update.json?ref=main'
 PKG = 'enigma2-plugin-extensions-tiviepg'
-MIN_REVISION = 22
+MIN_REVISION = 23
 MAX_PACKAGE = 32 * 1024 * 1024
 MAX_JSON = 65536
 HERE = sys.argv[1]
@@ -94,7 +94,7 @@ def https_download(url, path, limit, api=False):
             if os.path.isfile(ca):
                 ctx.load_verify_locations(cafile=ca)
                 break
-        headers = {'User-Agent': 'TiviEPG-installer/1.0.22', 'Cache-Control': 'no-cache'}
+        headers = {'User-Agent': 'TiviEPG-installer/1.0.23', 'Cache-Control': 'no-cache'}
         if api:
             headers['Accept'] = 'application/vnd.github.raw'
         response = build_opener(NoRedirect(), HTTPSHandler(context=ctx)).open(
@@ -145,7 +145,7 @@ def parse_manifest(path, ext):
     ver = m.get('version', '')
     rev = m.get('revision')
     if m.get('name') != 'TiviEPG' or isinstance(rev, bool) or not isinstance(rev, int) or rev < MIN_REVISION:
-        raise ValueError('Stale or invalid update.json (requires revision 22 or later).')
+        raise ValueError('Stale or invalid update.json (requires revision 23 or later).')
     if not re.match(r'^[0-9]+\.[0-9]+\.[0-9]+\Z', ver):
         raise ValueError('Invalid version.')
     filename = '%s_%s_all.%s' % (PKG, ver, ext)

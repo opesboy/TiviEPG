@@ -1,18 +1,18 @@
 {
   "name": "TiviEPG",
-  "version": "1.0.22",
-  "revision": 22,
-  "notes": "IMPORTANT: if the installed version is older than 1.0.20, press NO and use the installer command (YES crashes in those old versions; fixed since 1.0.20). New in 1.0.22: new Translate page (button 2) - tick the channels, then the green key translates them; the choice stays with the channel, Default clears all; two free translation services; picons found online by the channel name, for one channel (button 3) or all linked channels; make your own picon: a logo or the channel name in several fonts over a photo found online; TvProfil guide (Croatia / Balkans); smarter automatic time.",
+  "version": "1.0.23",
+  "revision": 23,
+  "notes": "IMPORTANT: if the installed version is older than 1.0.20, press NO and use the installer command (YES crashes in those old versions; fixed since 1.0.20). New in 1.0.23: IPTV channels of every bouquet maker can be linked; Translate page (button 2) - tick the channels, the green key translates them; picon maker (button 3): a logo or the channel name over a photo found online, 7 shapes; picons for all linked channels; pictures are read online, nothing is kept on the HDD; links shared between multiboot images; support for VTi; TvProfil guide.",
   "packages": {
     "ipk": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.22_all.ipk",
-      "sha256": "2229161624cd6b3ec7f8d5e1bf41ec132a1571739e8a72ef5217c32b1a127a02",
-      "size": 3289592
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.23_all.ipk",
+      "sha256": "07e2ef5dcf47b2d9c80b687f1da724875df90fab75f2884469f3a0084502d0a5",
+      "size": 3289730
     },
     "deb": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.22_all.deb",
-      "sha256": "12f68df44a81ef7c41407dbc93f7b0c687e1fb5643e06958308384383e57bf9d",
-      "size": 3289840
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.23_all.deb",
+      "sha256": "ea106f0e0bb3e5e2fb752df38fedc65b87d45a63644e5de5cdc2a3b0808b54ef",
+      "size": 3289982
     }
   }
 }
