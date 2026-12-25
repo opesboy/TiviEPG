@@ -1,18 +1,18 @@
 {
   "name": "TiviEPG",
-  "version": "1.0.21",
-  "revision": 21,
-  "notes": "IMPORTANT: if the installed version is older than 1.0.20, press NO and use the installer command (YES crashes in those old versions; fixed since 1.0.20). New: titles and descriptions translated into 13 languages (button 2: one channel, a bouquet or all), linked channels never show the satellite's own EPG, new guides, new keys, Python 2 fix for Arabic channel names.",
+  "version": "1.0.22",
+  "revision": 22,
+  "notes": "IMPORTANT: if the installed version is older than 1.0.20, press NO and use the installer command (YES crashes in those old versions; fixed since 1.0.20). New in 1.0.22: new Translate page (button 2) - tick the channels, then the green key translates them; the choice stays with the channel, Default clears all; two free translation services; picons found online by the channel name, for one channel (button 3) or all linked channels; make your own picon: a logo or the channel name in several fonts over a photo found online; TvProfil guide (Croatia / Balkans); smarter automatic time.",
   "packages": {
     "ipk": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.21_all.ipk",
-      "sha256": "e1ace54c28ca98810c89d8efa55eeaf67e21878d7e0f94f11791a7a4bda17f41",
-      "size": 3510152
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.22_all.ipk",
+      "sha256": "2229161624cd6b3ec7f8d5e1bf41ec132a1571739e8a72ef5217c32b1a127a02",
+      "size": 3289592
     },
     "deb": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.21_all.deb",
-      "sha256": "553ee1f88bb45ef9be3fc7756691794fdabba7c5ab673cbaf8022571425ca65a",
-      "size": 3510426
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.22_all.deb",
+      "sha256": "12f68df44a81ef7c41407dbc93f7b0c687e1fb5643e06958308384383e57bf9d",
+      "size": 3289840
     }
   }
 }
