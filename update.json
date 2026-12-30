@@ -1,18 +1,18 @@
 {
   "name": "TiviEPG",
-  "version": "1.0.24",
-  "revision": 24,
-  "notes": "IMPORTANT: if the installed version is older than 1.0.20, press NO and use the installer command (YES crashes in those old versions; fixed since 1.0.20). New in 1.0.24: linked channels keep the chosen guide, the programme language can be translated for all linked channels; Translate page (2); picon maker (3): a logo or the channel name over a photo found online, 7 shapes; pictures are read online, nothing is kept on the HDD; links shared between multiboot images; support for VTi; TvProfil guide.",
+  "version": "1.0.25",
+  "revision": 25,
+  "notes": "IMPORTANT: if the installed version is older than 1.0.20, press NO and use the installer command (YES crashes in those old versions; fixed since 1.0.20). New in 1.0.25: posters from the TiviNova skin on the review page; the channels of the Qatar guide have their right names; 16 new guides: beIN SPORTS, Jordan, Abu Dhabi Sports, world sports, DAZN, Turkey, Greece, Spain, India, Asia. Also: linked channels keep the chosen guide, each channel has its own translation language (2); picon maker (3): posters of the channel's programmes, satellite logos, 7 shapes, any size; VTi; TvProfil guide.",
   "packages": {
     "ipk": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.24_all.ipk",
-      "sha256": "2b5741cd3ee1321b87d8351444c0b9ecb6b9c10ce4324620db1938a2823e1123",
-      "size": 3297124
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.25_all.ipk",
+      "sha256": "ee7a8057aced7eb28c9307778020aa0b9968c05bf8939059abc7ef485fd2f4fb",
+      "size": 2727776
     },
     "deb": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.24_all.deb",
-      "sha256": "448129a12d7fc592245e37fc8716639761fffc837896e95d6c682884ec9a737b",
-      "size": 3297370
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.25_all.deb",
+      "sha256": "4f739eb251d6648b8adeb036fd68bb6951308478e48f70450e6bd1db5e61b1a3",
+      "size": 2728004
     }
   }
 }
