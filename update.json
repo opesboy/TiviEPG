@@ -1,18 +1,18 @@
 {
   "name": "TiviEPG",
-  "version": "1.0.26",
-  "revision": 26,
-  "notes": "IMPORTANT: if the installed version is older than 1.0.20, press NO and use the installer command (YES crashes in those old versions; fixed since 1.0.20). New in 1.0.26: the Translate page (2) also translates the satellite's own guide, for channels without a linked guide; the list of time shifts shows the programme on now with each one; times of the Egyptian and Rotana guides; app language and programme language apart. Also: 16 more guides, picon maker (3), translation for each channel (2), TvProfil guide.",
+  "version": "1.0.27",
+  "revision": 27,
+  "notes": "IMPORTANT: if the installed version is older than 1.0.20, press NO and use the installer command (YES crashes in those old versions; fixed since 1.0.20). New in 1.0.27: proper Arabic names for the programmes of Arab channels; the update of the guide is several times lighter, only the linked channels are read. Also: translation for each channel and the satellite's own guide (2), picon maker (3), 16 more guides.",
   "packages": {
     "ipk": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.26_all.ipk",
-      "sha256": "4c4f32fc93713d7be12443c686acea95380febe269bf8ee87a73a27cb09ab799",
-      "size": 2733048
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.27_all.ipk",
+      "sha256": "cde23bbe7c69fa4eb83b9809962dae09bbbb9176257c4fe8bd9d847d766faef1",
+      "size": 2741638
     },
     "deb": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.26_all.deb",
-      "sha256": "8b69ac415de3e0e940b143570667845456fab913195dcf0b9934789ee30c0a08",
-      "size": 2733038
+      "url": "https://raw.githubusercontent.com/opesboy/TiviEPG/main/enigma2-plugin-extensions-tiviepg_1.0.27_all.deb",
+      "sha256": "1dbf417ae82f361e1dafa1eb0ea65ee968af8ae0760219792133a6fd0d2cfd2b",
+      "size": 2741564
     }
   }
 }
